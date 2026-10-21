@@ -14,19 +14,19 @@ if("serviceWorker" in navigator) {
 const prepinacscope = document.getElementById("scopeSwitch");
 const prepinacdrum = document.getElementById("drumSwitch");
 
-const obrazek = document.getElementById("baslrImg");
+const obrazek = document.getElementById("basrlImg");
 
 prepinacscope.addEventListener("change",prepniObrazek);
 prepinacdrum.addEventListener("change",prepniObrazek);
 
 function prepniObrazek(event){
-    if(prepinacscope.checked){
-        obrazek.src = "BaslrWithScope.png";
-    } else if (prepinacdrum){
-        obrazek.src = "BaslrWithDrum.png";
+    if(!prepinacscope.checked && !prepinacdrum.checked){
+        obrazek.src = "Basrl.png";
     } else if (prepinacdrum.checked && prepinacscope.checked){
-        obrazek.src = "BaslrWithScopeAndDrum.png"
-    } else {
-        obrazek.src = "Baslr.png";
+        obrazek.src = "BasrlWithScopeAndDrum.png";
+    } else if (prepinacscope.checked){
+        obrazek.src = "BasrlWithScope.png"
+    } else if (prepinacdrum.checked){
+        obrazek.src = "BasrlWithDrum.png";
     }
 }

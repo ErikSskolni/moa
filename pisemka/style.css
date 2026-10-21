@@ -13,13 +13,6 @@ body>div {
     border-radius: 10px;
     padding: 10px;
 }
-#scope{
-    display: flex;
-}
-
-#drum{
-    display: flex;
-}
 
 #baslrImg {
     width: 300px;
