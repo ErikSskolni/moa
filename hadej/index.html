@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Jednoduchá hra Hádej číslo od 1 do 50.">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <title>Hádej číslo</title>
+</head>
+<body>
+<main class="game">
+    <h1>Myslím si číslo</h1>
+
+    <form id="guess-form">
+        <label class="sr-only" for="guess">Tvůj odhad</label>
+        <input
+                id="guess"
+                type="number"
+                min="1"
+                max="50"
+                step="1"
+                placeholder="Tvůj odhad"
+                inputmode="numeric"
+                required
+        >
+        <button id="guess-button" type="submit">Hádat</button>
+    </form>
+
+    <p id="message" class="message" aria-live="polite">
+        Zadej svůj odhad (1 - 50)
+    </p>
+
+    <p id="attempts" class="attempts" aria-live="polite"></p>
+    <button id="restart-button" class="restart hidden" type="button">Hrát znovu</button>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
