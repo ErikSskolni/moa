@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <script src = "index.js"></script>
+    <title>Ohmův zákon</title>
+</head>
+<body>
+    <div>
+        <h1>Myslím si číslo</h1>
+        <h2>Napeti [V]</h2>
+        <input id="napeti" type="number" placeholder="Napeti ve [V]">
+        <h2>Proud [A]</h2>
+        <input id="proud" type="number" placeholder="Proud v [A]">
+        <h2>Odpor [Ω]</h2>
+        <input id="odpor" type="number" placeholder="Odpor v [Ω]">
+        <button onclick="spocitej()" id="vysledek">Spočítat</button>
+        <div id="error"></div>
+    </div>
+</body>
+</html>

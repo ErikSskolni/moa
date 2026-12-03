@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kámen nůžky papír</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <script src="index.js" defer></script>
+</head>
+<body>
+<div>
+    <h1>Kámen Nůžky Papír</h1>
+    <h2>Hráč</h2>
+    <div>
+        <table>
+            <tr><td>Kámen:</td> <td><input type="radio" name="player" value="Kámen" checked></td></tr>
+            <tr><td>Nůžky:</td> <td><input type="radio" name="player" value="Nůžky"></td></tr>
+            <tr><td>Papír:</td> <td><input type="radio" name="player" value="Papír"></td></tr>
+        </table>
+    </div>
+    <button onclick="hra()" id="play_button">Hraj</button>
+    <h2>Počítač</h2>
+    <div id = "cpu_label"></div>
+    <h2>Výsledek</h2>
+    <div id = "result_label"></div>
+</div>
+</body>
+</html>
